@@ -1,0 +1,8 @@
+id,type,vendor,team,amount,status,users,last_used_days_ago,benchmark_amount
+1,SaaS,Zoom,Engineering,12000,Active,45,5,0
+2,SaaS,Zoom,Marketing,12000,Active,12,5,0
+3,SaaS,Slack,HR,8000,Active,10,90,0
+4,Vendor,PrintCo,Ops,59000,Active,0,2,50000
+5,Vendor,CloudStore,IT,95000,Active,0,1,80000
+6,SaaS,Adobe CC,Design,5000,Active,3,120,0
+7,SaaS,Figma,Design,4000,Active,3,95,0
